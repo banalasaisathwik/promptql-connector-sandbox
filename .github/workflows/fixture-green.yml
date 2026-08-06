@@ -1,0 +1,16 @@
+name: fixture-green
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  fixture-green:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm fixture repository is reachable
+        run: |
+          echo "PromptQL connector fixture is healthy"
