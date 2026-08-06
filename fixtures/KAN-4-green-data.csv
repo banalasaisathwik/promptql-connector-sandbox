@@ -1,0 +1,2 @@
+case,jira_key,expected_check
+green-data,KAN-4,success
