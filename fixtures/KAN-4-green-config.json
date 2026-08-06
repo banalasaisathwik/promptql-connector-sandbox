@@ -1,0 +1,5 @@
+{
+  "case": "green-config",
+  "jira_key": "KAN-4",
+  "expected_check": "success"
+}
