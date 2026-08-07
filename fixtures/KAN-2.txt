@@ -1,0 +1,2 @@
+KAN-2 live connector fixture
+Jira category: indeterminate
