@@ -1,0 +1,2 @@
+KAN-3 live connector fixture
+Jira category: done
